@@ -1,4 +1,4 @@
-# Desafio-Pipelora-AI
+# Desafio-Tecnico
 
 - Url utilizada para fazer o login: https://the-internet.herokuapp.com/login
 
